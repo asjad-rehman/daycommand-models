@@ -20,7 +20,9 @@ The parser is tuned for DayCommand’s calendar schema. Review output before app
 
 The internal v3 evaluation counted 101 full matches in 112 held-out full-command cases. A full match requires valid output and matching action and fields. The release makes the model available for inspection. Reproducing the published score requires the original application harness and evaluation data, which are private. See the [engineering case study](https://github.com/asjad-rehman/engineering-portfolio/tree/main/case-studies/daycommand).
 
-See the [public evaluation protocol](EVALUATION.md) and its standalone scoring tool.\n\n## Licensing and provenance
+See the [public evaluation protocol](EVALUATION.md) and its standalone scoring tool.
+
+## Licensing and provenance
 
 The recorded training configuration identifies [mlx-community/Qwen2.5-1.5B-Instruct-4bit](https://huggingface.co/mlx-community/Qwen2.5-1.5B-Instruct-4bit) as the starting checkpoint. Both that model card and the [Qwen Instruct upstream model card](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct) identify Apache 2.0. The v3 release was fine-tuned and converted into a Q4_K_M GGUF.
 
