@@ -1,0 +1,7 @@
+{"id": "ex-create-1", "category": "create", "input": "Add a planning session Tuesday at 9am", "output": {"action": "create", "fields": {"title": "Planning session", "start": "2027-01-12T09:00:00-06:00"}}}
+{"id": "ex-create-2", "category": "create", "input": "Lunch with Priya on Wednesday at noon for 45 minutes", "output": {"action": "create", "fields": {"title": "Lunch with Priya", "start": "2027-01-13T12:00:00-06:00", "duration_minutes": 45}}}
+{"id": "ex-recurrence-1", "category": "recurrence", "input": "Book a team sync every other Thursday at 2pm", "output": {"action": "create", "fields": {"title": "Team sync", "start": "2027-01-14T14:00:00-06:00", "recurrence": {"frequency": "weekly", "interval": 2}}}}
+{"id": "ex-relative-1", "category": "relative_edit", "input": "Push the design review back an hour", "output": {"action": "update", "fields": {"target": "Design review", "shift_minutes": 60}}}
+{"id": "ex-ambiguous-1", "category": "ambiguous_reference", "input": "Move it to Friday", "output": {"action": "clarify", "fields": {"missing": "target"}}}
+{"id": "ex-cancel-1", "category": "cancellation", "input": "Cancel tomorrow's dentist appointment", "output": {"action": "delete", "fields": {"target": "Dentist appointment", "date": "2027-01-12"}}}
+{"id": "ex-out-of-scope-1", "category": "out_of_scope", "input": "What's the capital of France?", "output": {"action": "unsupported", "fields": {}}}

@@ -1,0 +1,6 @@
+{"id": "ex-create-1", "output": {"fields": {"start": "2027-01-12T09:00:00-06:00", "title": "Planning session"}, "action": "create"}}
+{"id": "ex-create-2", "output": {"action": "create", "fields": {"title": "Lunch with Priya", "start": "2027-01-13T12:00:00-06:00"}}}
+{"id": "ex-recurrence-1", "output": {"action": "create", "fields": {"title": "Team sync", "start": "2027-01-14T14:00:00-06:00", "recurrence": {"frequency": "weekly", "interval": 1}, "location": "Room 4"}}}
+{"id": "ex-relative-1", "output": {"action": "create", "fields": {"title": "Design review"}}}
+{"id": "ex-ambiguous-1", "output": null}
+{"id": "ex-out-of-scope-1", "output": {"action": "unsupported", "fields": {}}}
