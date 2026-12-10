@@ -2,6 +2,7 @@ name: Test
 
 on:
   push:
+    branches: [main]
   pull_request:
 
 permissions:
@@ -10,14 +11,15 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
+    # Official images keep EOL versions available on any runner OS.
+    container: python:${{ matrix.python-version }}-slim
     strategy:
+      fail-fast: false
       matrix:
-        python-version: ["3.8", "3.13"]
+        # The oldest Python that score.py supports, and the newest release.
+        python-version: ["3.8", "3"]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: ${{ matrix.python-version }}
+      - uses: actions/checkout@v5
       - name: Run tests
         run: python -m unittest discover -s tests -v
       - name: Score the example files
