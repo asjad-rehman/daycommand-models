@@ -1,0 +1,21 @@
+DayCommand intent models
+
+The model weights published in this repository's releases are derived from
+Qwen2.5-1.5B-Instruct.
+
+Qwen2.5-1.5B-Instruct
+Copyright 2024 Alibaba Cloud
+Licensed under the Apache License, Version 2.0
+https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct
+
+licenses/Qwen2.5-1.5B-Instruct-LICENSE.txt is a verbatim copy of the upstream
+LICENSE file at revision 989aa7980e4cf806f80c7fef2b1adb7bc71aa306
+(SHA-256 832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e).
+
+Changes from the upstream model in calendarai-intent-v3-q4_k_m.gguf:
+- Started from mlx-community/Qwen2.5-1.5B-Instruct-4bit, revision
+  8b403126fc14f14cfc99bb4cfa72ecbc129ea677: a 4-bit MLX conversion of the
+  upstream model, made with mlx-lm 0.18.1.
+- Fine-tuned with QLoRA on DayCommand calendar-command data, with the adapter
+  fused into the model.
+- Converted to GGUF and quantized to Q4_K_M.

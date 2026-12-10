@@ -1,0 +1,3 @@
+# Keep the verbatim upstream license byte-identical, and checksums LF-only.
+licenses/** -text
+SHA256SUMS text eol=lf

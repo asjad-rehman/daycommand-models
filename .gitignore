@@ -1,0 +1,3 @@
+# Model weights ship as release assets, never as commits.
+*.gguf
+__pycache__/
